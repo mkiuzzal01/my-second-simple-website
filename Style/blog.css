@@ -45,3 +45,18 @@ nav > ul > li {
   background-color: #eab308;
   color: #0f172a;
 }
+
+main {
+  max-width: 960px;
+  margin: 28px auto;
+  padding: 0 16px;
+}
+
+.story-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+}

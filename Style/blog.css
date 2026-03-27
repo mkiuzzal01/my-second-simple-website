@@ -9,3 +9,18 @@ body {
   color: #1f2937;
   background-color: #f8fafc;
 }
+
+.site-header {
+  background-color: #0f172a;
+  padding: 14px 20px;
+}
+
+.site-header nav ul {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 960px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}

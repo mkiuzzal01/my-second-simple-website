@@ -24,3 +24,24 @@ body {
   flex-wrap: wrap;
   gap: 12px;
 }
+
+nav > ul > li {
+  display: inline-block;
+  margin-right: 4px;
+}
+
+.manu {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 6px;
+  color: #e2e8f0;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.manu:hover,
+.manu.active {
+  background-color: #eab308;
+  color: #0f172a;
+}

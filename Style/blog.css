@@ -60,3 +60,27 @@ main {
   margin-bottom: 24px;
   box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
 }
+
+.publish-meta {
+  font-size: 0.9rem;
+  color: #475569;
+  margin-bottom: 12px;
+}
+
+figure {
+  margin: 16px 0;
+}
+
+figure img,
+figure video {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
+
+figcaption {
+  margin-top: 8px;
+  font-size: 0.875rem;
+  color: #64748b;
+}
